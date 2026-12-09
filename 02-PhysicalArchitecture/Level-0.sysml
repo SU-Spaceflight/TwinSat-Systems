@@ -9,6 +9,8 @@ package Level0Parts {
         part propulsion;
         part cdhs;
         part comms;
+        part structure;
+
 
         action mission : Mission;
     }
